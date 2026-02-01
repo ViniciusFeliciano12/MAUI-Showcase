@@ -3,7 +3,6 @@ using Maui_Showcase.Services.Interfaces;
 using System.Windows.Input;
 using Maui_Showcase.MVVM.Model;
 using System.Diagnostics;
-using CommunityToolkit.Maui.Alerts;
 using Maui_Showcase.Utils;
 
 namespace Maui_Showcase.MVVM.ViewModel.External
@@ -15,6 +14,8 @@ namespace Maui_Showcase.MVVM.ViewModel.External
 
         public IRestService RestService { get; set; }
         public ICommand RegisterCommand { get; set; }
+        public ICommand ChangePasswordVisibility { get; set; }
+        public ICommand ChangeConfirmPasswordVisibility { get; set; }
 
         #endregion
 
@@ -53,16 +54,43 @@ namespace Maui_Showcase.MVVM.ViewModel.External
             }
         }
 
+        private bool _passwordNotVisible = true;
+        public bool PasswordNotVisible
+        {
+            get => _passwordNotVisible;
+            set
+            {
+                _passwordNotVisible = value;
+                OnPropertyChanged(nameof(PasswordNotVisible));
+            }
+        }
+
+        private bool _confirmPasswordNotVisible = true;
+        public bool ConfirmPasswordNotVisible
+        {
+            get => _confirmPasswordNotVisible;
+            set
+            {
+                _confirmPasswordNotVisible = value;
+                OnPropertyChanged(nameof(ConfirmPasswordNotVisible));
+            }
+        }
+
         #endregion
 
         public RegisterViewModel(INavigationService navigation, IRestService rest) : base(navigation)
         {
             RestService = rest;
             RegisterCommand = new AsyncRelayCommand(Register);
+
+            ChangePasswordVisibility = new Command(item => PasswordNotVisible = !PasswordNotVisible);
+            ChangeConfirmPasswordVisibility = new Command(item => ConfirmPasswordNotVisible = !ConfirmPasswordNotVisible);
         }
 
         private async Task Register()
         {
+            IsBusy = true;
+
             try
             {
                 if (string.IsNullOrEmpty(Username) || string.IsNullOrEmpty(Password) || string.IsNullOrEmpty(ConfirmPassword))
@@ -75,9 +103,9 @@ namespace Maui_Showcase.MVVM.ViewModel.External
                 var result = await RestService.RegisterRequest(registerDTO);
 
                 string message = "";
-                bool succes = result.StatusCode == 200;
+                bool success = result.StatusCode == 200;
 
-                if (succes)
+                if (success)
                 {
                     message = "Registrado com sucesso";
                     await NavigationService.NavigateBack();
@@ -87,12 +115,14 @@ namespace Maui_Showcase.MVVM.ViewModel.External
                     message = "Falha ao registrar";
                 }
 
-                await CustomSnackbar.Display(message, !succes);
+                await CustomSnackbar.Display(message, !success);
             }
             catch (Exception ex)
             {
                 Debug.WriteLine(ex.InnerException);
             }
+
+            IsBusy = false;
         }
     }
 }

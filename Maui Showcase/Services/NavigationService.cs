@@ -1,12 +1,14 @@
-﻿using Maui_Showcase.MVVM.View.External;
+﻿using Maui_Showcase.Internal;
+using Maui_Showcase.MVVM.View.External;
 using Maui_Showcase.Services.Interfaces;
 using Maui_Showcase.Utils;
-using Microsoft.Maui.Devices;
 
 namespace Maui_Showcase.Services
 {
-    public class NavigationService : NotifyPropertyChanged, INavigationService
+    public partial class NavigationService : NotifyPropertyChanged, INavigationService
     {
+        #region GlobamParams
+
         private bool _navigationEnabled = true;
         public bool NavigationEnabled
         {
@@ -18,32 +20,34 @@ namespace Maui_Showcase.Services
             }
         }
 
-        protected bool CheckInternet()
+        #endregion
+
+        #region Basic Navigation
+
+        public async Task NavigateBack()
         {
-            if (Connectivity.NetworkAccess != NetworkAccess.Internet)
-            {
-                //OpenAtencaoPopup(AppResources.toastSemConexao, PopupType.atencao);
-                return false;
-            }
-            return true;
+            await Shell.Current.GoToAsync("../");
         }
 
-        public async void OpenAtencaoPopup()
-        {
-            //var popup = new AtencaoPopupPage(this, mensagem, type);
+        #endregion
 
-            //await Application.Current.Windows[0].Page.ShowPopupAsync(popup, _shapeNull);
-        }
+        #region ParteExterna
 
         public async Task NavigateToRegisterPage()
         {
             await Shell.Current.GoToAsync(nameof(RegisterPage));
         }
 
-        public async Task NavigateBack()
+        #endregion
+
+        #region ParteInterna
+
+        public void Login()
         {
-            await Shell.Current.GoToAsync("../");
+            Application.Current!.Windows[0].Page = new AppShellInternal();
         }
+
+        #endregion
 
     }
 }

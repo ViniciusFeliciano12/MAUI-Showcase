@@ -8,5 +8,11 @@
         public Task NavigateBack();
 
         #endregion
+
+        #region Internal
+
+        public void Login();
+
+        #endregion
     }
 }

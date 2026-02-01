@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
     Este código foi gerado por uma ferramenta.
-    Ele foi gerado de C:\github\Maui Showcase\Maui Showcase\Platforms\Android\AndroidManifest.xml
+    Ele foi gerado de C:\github\MAUI-Showcase\Maui Showcase\Platforms\Android\AndroidManifest.xml
     As alterações feitas neste arquivo poderão causar comportamento incorreto e serão perdidas se
     o conteúdo for regenerado.
 -->
@@ -11,6 +11,9 @@
   <uses-permission android:name="android.permission.INTERNET" />
   <permission android:name="com.companyname.mauishowcase.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature" />
   <uses-permission android:name="com.companyname.mauishowcase.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+  <!-- suppress DeprecatedClassUsageInspection -->
+  <uses-permission android:name="android.permission.USE_FINGERPRINT" />
   <application android:name="crc649e55ab3f1ca9b791.MainApplication" android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:debuggable="true" android:extractNativeLibs="true" android:icon="@mipmap/appicon" android:label="Maui Showcase" android:roundIcon="@mipmap/appicon_round" android:supportsRtl="true">
     <activity android:name="crc649e55ab3f1ca9b791.MainActivity" android:configChanges="density|orientation|smallestScreenSize|screenLayout|screenSize|uiMode" android:exported="true" android:launchMode="singleTop" android:theme="@style/Maui.SplashTheme">
       <intent-filter>

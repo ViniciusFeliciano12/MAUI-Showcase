@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\github\\MAUI-Showcase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mvvm\\viewmodel\\external\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mvvm\\viewmodel\\external\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\services\\restservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\services\\restservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mvvm\\view\\internal\\appshellinternal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mvvm\\view\\internal\\appshellinternal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mvvm\\view\\internal\\appshellinternal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mvvm\\view\\internal\\appshellinternal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mvvm\\model\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mvvm\\model\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mvvm\\view\\internal\\startpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mvvm\\view\\internal\\startpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mvvm\\view\\internal\\startpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mvvm\\view\\internal\\startpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mvvm\\view\\external\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mvvm\\view\\external\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mvvm\\view\\external\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mvvm\\view\\external\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mvvm\\viewmodel\\external\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mvvm\\viewmodel\\external\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|c:\\github\\maui-showcase\\maui showcase\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E61EE5CA-7BD1-41BA-AD74-4E75C06CF0AB}|Maui Showcase\\Maui Showcase.csproj|solutionrelative:maui showcase\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShellInternal.xaml.cs",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\Internal\\AppShellInternal.xaml.cs",
+              "RelativeDocumentMoniker": "Maui Showcase\\MVVM\\View\\Internal\\AppShellInternal.xaml.cs",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\Internal\\AppShellInternal.xaml.cs",
+              "RelativeToolTip": "Maui Showcase\\MVVM\\View\\Internal\\AppShellInternal.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:48:16.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NavigationService.cs",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\Services\\NavigationService.cs",
+              "RelativeDocumentMoniker": "Maui Showcase\\Services\\NavigationService.cs",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\Services\\NavigationService.cs",
+              "RelativeToolTip": "Maui Showcase\\Services\\NavigationService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAArwC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:34:26.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\ViewModel\\External\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Maui Showcase\\MVVM\\ViewModel\\External\\LoginViewModel.cs",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\ViewModel\\External\\LoginViewModel.cs",
+              "RelativeToolTip": "Maui Showcase\\MVVM\\ViewModel\\External\\LoginViewModel.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAowGkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T04:30:20.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RestService.cs",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\Services\\RestService.cs",
+              "RelativeDocumentMoniker": "Maui Showcase\\Services\\RestService.cs",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\Services\\RestService.cs",
+              "RelativeToolTip": "Maui Showcase\\Services\\RestService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADgvx4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T04:37:31.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShellInternal.xaml",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\Internal\\AppShellInternal.xaml",
+              "RelativeDocumentMoniker": "Maui Showcase\\MVVM\\View\\Internal\\AppShellInternal.xaml",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\Internal\\AppShellInternal.xaml",
+              "RelativeToolTip": "Maui Showcase\\MVVM\\View\\Internal\\AppShellInternal.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-01T06:48:17.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\Model\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "Maui Showcase\\MVVM\\Model\\LoginResponseDto.cs",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\Model\\LoginResponseDto.cs",
+              "RelativeToolTip": "Maui Showcase\\MVVM\\Model\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T07:03:26.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StartPage.xaml",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\Internal\\StartPage.xaml",
+              "RelativeDocumentMoniker": "Maui Showcase\\MVVM\\View\\Internal\\StartPage.xaml",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\Internal\\StartPage.xaml",
+              "RelativeToolTip": "Maui Showcase\\MVVM\\View\\Internal\\StartPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-01T06:49:57.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StartPage.xaml.cs",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\Internal\\StartPage.xaml.cs",
+              "RelativeDocumentMoniker": "Maui Showcase\\MVVM\\View\\Internal\\StartPage.xaml.cs",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\Internal\\StartPage.xaml.cs",
+              "RelativeToolTip": "Maui Showcase\\MVVM\\View\\Internal\\StartPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:50:42.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\ViewModel\\External\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Maui Showcase\\MVVM\\ViewModel\\External\\RegisterViewModel.cs",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\ViewModel\\External\\RegisterViewModel.cs",
+              "RelativeToolTip": "Maui Showcase\\MVVM\\ViewModel\\External\\RegisterViewModel.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwFYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:21:56.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "Maui Showcase\\MauiProgram.cs",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MauiProgram.cs",
+              "RelativeToolTip": "Maui Showcase\\MauiProgram.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T05:32:57.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\External\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Maui Showcase\\MVVM\\View\\External\\LoginPage.xaml",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\External\\LoginPage.xaml",
+              "RelativeToolTip": "Maui Showcase\\MVVM\\View\\External\\LoginPage.xaml",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvysAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-01T05:18:54.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\External\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "Maui Showcase\\MVVM\\View\\External\\RegisterPage.xaml",
+              "ToolTip": "C:\\github\\MAUI-Showcase\\Maui Showcase\\MVVM\\View\\External\\RegisterPage.xaml",
+              "RelativeToolTip": "Maui Showcase\\MVVM\\View\\External\\RegisterPage.xaml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAIwE8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-01T05:08:49.975Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

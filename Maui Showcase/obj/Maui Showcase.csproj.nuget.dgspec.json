@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\github\\Maui Showcase\\Maui Showcase\\Maui Showcase.csproj": {}
+    "C:\\github\\MAUI-Showcase\\Maui Showcase\\Maui Showcase.csproj": {}
   },
   "projects": {
-    "C:\\github\\Maui Showcase\\Maui Showcase\\Maui Showcase.csproj": {
+    "C:\\github\\MAUI-Showcase\\Maui Showcase\\Maui Showcase.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\github\\Maui Showcase\\Maui Showcase\\Maui Showcase.csproj",
+        "projectUniqueName": "C:\\github\\MAUI-Showcase\\Maui Showcase\\Maui Showcase.csproj",
         "projectName": "Maui Showcase",
-        "projectPath": "C:\\github\\Maui Showcase\\Maui Showcase\\Maui Showcase.csproj",
+        "projectPath": "C:\\github\\MAUI-Showcase\\Maui Showcase\\Maui Showcase.csproj",
         "packagesPath": "C:\\Users\\vinic\\.nuget\\packages\\",
-        "outputPath": "C:\\github\\Maui Showcase\\Maui Showcase\\obj\\",
+        "outputPath": "C:\\github\\MAUI-Showcase\\Maui Showcase\\obj\\",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "fallbackFolders": [
@@ -92,6 +92,14 @@
               "target": "Package",
               "version": "[9.0.9, )",
               "autoReferenced": true
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.5-beta1, )"
+            },
+            "Plugin.Fingerprint": {
+              "target": "Package",
+              "version": "[3.0.0-beta.1, )"
             }
           },
           "imports": [
@@ -143,6 +151,14 @@
               "target": "Package",
               "version": "[9.0.9, )",
               "autoReferenced": true
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.5-beta1, )"
+            },
+            "Plugin.Fingerprint": {
+              "target": "Package",
+              "version": "[3.0.0-beta.1, )"
             }
           },
           "imports": [
@@ -194,6 +210,14 @@
               "target": "Package",
               "version": "[9.0.9, )",
               "autoReferenced": true
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.5-beta1, )"
+            },
+            "Plugin.Fingerprint": {
+              "target": "Package",
+              "version": "[3.0.0-beta.1, )"
             }
           },
           "imports": [
@@ -240,6 +264,14 @@
             "Microsoft.Maui.Controls": {
               "target": "Package",
               "version": "[9.0.120, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.5-beta1, )"
+            },
+            "Plugin.Fingerprint": {
+              "target": "Package",
+              "version": "[3.0.0-beta.1, )"
             }
           },
           "imports": [

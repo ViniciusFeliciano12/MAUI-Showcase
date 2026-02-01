@@ -1,9 +1,10 @@
-namespace Maui_Showcase.MVVM.View.Internal;
-
-public partial class AppShellInternal : ContentPage
+﻿namespace Maui_Showcase.Internal
 {
-	public AppShellInternal()
-	{
-		InitializeComponent();
-	}
+    public partial class AppShellInternal : Shell
+    {
+        public AppShellInternal()
+        {
+            InitializeComponent();
+        }
+    }
 }

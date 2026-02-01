@@ -3812,11 +3812,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\github\\Maui Showcase\\TodoApi\\TodoApi.csproj",
+      "projectUniqueName": "C:\\github\\MAUI-Showcase\\TodoApi\\TodoApi.csproj",
       "projectName": "TodoApi",
-      "projectPath": "C:\\github\\Maui Showcase\\TodoApi\\TodoApi.csproj",
+      "projectPath": "C:\\github\\MAUI-Showcase\\TodoApi\\TodoApi.csproj",
       "packagesPath": "C:\\Users\\vinic\\.nuget\\packages\\",
-      "outputPath": "C:\\github\\Maui Showcase\\TodoApi\\obj\\",
+      "outputPath": "C:\\github\\MAUI-Showcase\\TodoApi\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

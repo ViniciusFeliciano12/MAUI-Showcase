@@ -20,5 +20,15 @@ namespace Maui_Showcase
             builder.Services.AddSingleton<IRestService, RestService>();
             builder.Services.AddSingleton<INavigationService, NavigationService>();
         }
+
+        public static void LoadFonts(MauiAppBuilder builder)
+        {
+            builder.ConfigureFonts(fonts =>
+            {
+                fonts.AddFont("Font Awesome 7 Free-Solid-900.otf", "FontAwesomeSolid");
+                fonts.AddFont("Font Awesome 7 Free-Regular-400.otf", "FontAwesomeRegular");
+                fonts.AddFont("Font Awesome 7 Brands-Regular-400.otf", "FontAwesomeBrands");
+            });
+        }
     }
 }

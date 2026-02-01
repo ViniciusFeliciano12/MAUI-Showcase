@@ -4,62 +4,104 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:page="clr-namespace:Maui_Showcase.MVVM.ViewModel.External"
     x:Class="Maui_Showcase.MVVM.View.External.RegisterPage"
+    xmlns:custom="clr-namespace:Maui_Showcase.Custom"
     x:DataType="page:RegisterViewModel"
     Shell.NavBarIsVisible="False"
     HideSoftInputOnTapped="True"
     BackgroundColor="#BABABA">
     <ScrollView>
-        <VerticalStackLayout
-            VerticalOptions="Center">
-            <Border
-                Margin="16"
-                Padding="16, 24"
-                Stroke="Black"
-                VerticalOptions="Center"
-                BackgroundColor="White"
-                StrokeShape="RoundRectangle 16">
-                <VerticalStackLayout
-                    Spacing="12">
-                    <Label
-                        FontSize="20"
-                        Text="Registro"
-                        TextColor="Black"
-                        HorizontalOptions="Center" />
+        <Grid>
+            <ActivityIndicator 
+                Color="Black"
+                Margin="0,16,0,0"
+                HeightRequest="32"
+                VerticalOptions="Start"
+                IsVisible="{Binding IsBusy}"
+                IsRunning="{Binding IsBusy}"
+                IsEnabled="{Binding IsBusy}"/>
 
-                    <Border
-                        Padding="12,0"
-                        StrokeShape="RoundRectangle 12">
-                        <Entry
+            <VerticalStackLayout
+                VerticalOptions="Center">
+                <Border
+                    Margin="16"
+                    Padding="16, 24"
+                    Stroke="Black"
+                    VerticalOptions="Center"
+                    BackgroundColor="White"
+                    StrokeShape="RoundRectangle 16">
+                    <VerticalStackLayout
+                        Spacing="12">
+                        <Label
+                            FontSize="20"
+                            Text="Registro"
                             TextColor="Black"
-                            Placeholder="Username"
-                            Text="{Binding Username}" />
-                    </Border>
+                            HorizontalOptions="Center" />
 
-                    <Border
-                        Padding="12,0"
-                        StrokeShape="RoundRectangle 12">
-                        <Entry
-                            IsPassword="True"
-                            TextColor="Black"
-                            Placeholder="Password"
-                            Text="{Binding Password}" />
-                    </Border>
+                        <Border
+                            Padding="12,0"
+                            StrokeShape="RoundRectangle 12">
+                            <Entry
+                                TextColor="Black"
+                                Placeholder="Username"
+                                Text="{Binding Username}" />
+                        </Border>
 
-                    <Border
-                        Padding="12,0"
-                        StrokeShape="RoundRectangle 12">
-                        <Entry
-                            IsPassword="True"
-                            TextColor="Black"
-                            Placeholder="Confirm Password"
-                            Text="{Binding ConfirmPassword}" />
-                    </Border>
+                        <Border
+                            Padding="12,0"
+                            StrokeShape="RoundRectangle 12">
+                            <Grid
+                                ColumnDefinitions="*, Auto">
+                                <Entry
+                                    TextColor="Black"
+                                    Placeholder="Password"
+                                    Text="{Binding Password}"
+                                    IsPassword="{Binding PasswordNotVisible}" />
 
-                    <Button
-                        Text="Registrar"
-                        Command="{Binding RegisterCommand}" />
-                </VerticalStackLayout>
-            </Border>
-        </VerticalStackLayout>
+                                <custom:CustomFontAwesome
+                                    Grid.Column="1"
+                                    FontSize="18"
+                                    IconUnicode="f06e"
+                                    TextColor="Black"
+                                    VerticalOptions="Center">
+                                    <custom:CustomFontAwesome.GestureRecognizers>
+                                        <TapGestureRecognizer
+                                            Command="{Binding ChangePasswordVisibility}" />
+                                    </custom:CustomFontAwesome.GestureRecognizers>
+                                </custom:CustomFontAwesome>
+                            </Grid>
+                        </Border>
+
+                        <Border
+                            Padding="12,0"
+                            StrokeShape="RoundRectangle 12">
+                            <Grid
+                                ColumnDefinitions="*, Auto">
+                                <Entry
+                                    TextColor="Black"
+                                    Placeholder="Confirm Password"
+                                    Text="{Binding ConfirmPassword}"
+                                    IsPassword="{Binding ConfirmPasswordNotVisible}" />
+
+                                <custom:CustomFontAwesome
+                                    Grid.Column="1"
+                                    FontSize="18"
+                                    IconUnicode="f06e"
+                                    TextColor="Black"
+                                    VerticalOptions="Center">
+                                    <custom:CustomFontAwesome.GestureRecognizers>
+                                        <TapGestureRecognizer
+                                            Command="{Binding ChangeConfirmPasswordVisibility}" />
+                                    </custom:CustomFontAwesome.GestureRecognizers>
+                                </custom:CustomFontAwesome>
+                            </Grid>
+                        </Border>
+
+                        <Button
+                            Text="Registrar"
+                            Command="{Binding RegisterCommand}" />
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+        </Grid>
     </ScrollView>
 </ContentPage>

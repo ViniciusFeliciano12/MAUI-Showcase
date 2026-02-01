@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "WDmC+xrGERI=",
+  "dgSpecHash": "6+SQkRUrJs4=",
   "success": true,
-  "projectFilePath": "C:\\github\\Maui Showcase\\Maui Showcase\\Maui Showcase.csproj",
+  "projectFilePath": "C:\\github\\MAUI-Showcase\\Maui Showcase\\Maui Showcase.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\vinic\\.nuget\\packages\\communitytoolkit.maui\\12.3.0\\communitytoolkit.maui.12.3.0.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\communitytoolkit.maui.core\\12.3.0\\communitytoolkit.maui.core.12.3.0.nupkg.sha512",
@@ -32,6 +32,9 @@
     "C:\\Users\\vinic\\.nuget\\packages\\microsoft.web.webview2\\1.0.3179.45\\microsoft.web.webview2.1.0.3179.45.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\microsoft.windows.sdk.buildtools\\10.0.22621.756\\microsoft.windows.sdk.buildtools.10.0.22621.756.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\microsoft.windowsappsdk\\1.7.250909003\\microsoft.windowsappsdk.1.7.250909003.nupkg.sha512",
+    "C:\\Users\\vinic\\.nuget\\packages\\newtonsoft.json\\13.0.5-beta1\\newtonsoft.json.13.0.5-beta1.nupkg.sha512",
+    "C:\\Users\\vinic\\.nuget\\packages\\plugin.fingerprint\\3.0.0-beta.1\\plugin.fingerprint.3.0.0-beta.1.nupkg.sha512",
+    "C:\\Users\\vinic\\.nuget\\packages\\system.runtime.interopservices.nfloat.internal\\6.0.1\\system.runtime.interopservices.nfloat.internal.6.0.1.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\system.speech\\9.0.5\\system.speech.9.0.5.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\xamarin.android.glide\\4.16.0.12\\xamarin.android.glide.4.16.0.12.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\xamarin.android.glide.annotations\\4.16.0.12\\xamarin.android.glide.annotations.4.16.0.12.nupkg.sha512",
@@ -46,6 +49,7 @@
     "C:\\Users\\vinic\\.nuget\\packages\\xamarin.androidx.appcompat.appcompatresources\\1.7.0.6\\xamarin.androidx.appcompat.appcompatresources.1.7.0.6.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\xamarin.androidx.arch.core.common\\2.2.0.16\\xamarin.androidx.arch.core.common.2.2.0.16.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\xamarin.androidx.arch.core.runtime\\2.2.0.16\\xamarin.androidx.arch.core.runtime.2.2.0.16.nupkg.sha512",
+    "C:\\Users\\vinic\\.nuget\\packages\\xamarin.androidx.biometric\\1.1.0.9\\xamarin.androidx.biometric.1.1.0.9.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\xamarin.androidx.browser\\1.8.0.9\\xamarin.androidx.browser.1.8.0.9.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\xamarin.androidx.cardview\\1.0.0.34\\xamarin.androidx.cardview.1.0.0.34.nupkg.sha512",
     "C:\\Users\\vinic\\.nuget\\packages\\xamarin.androidx.collection\\1.5.0.1\\xamarin.androidx.collection.1.5.0.1.nupkg.sha512",

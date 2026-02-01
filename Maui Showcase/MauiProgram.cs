@@ -13,16 +13,13 @@ namespace Maui_Showcase
             builder
                 .UseMauiApp<App>()
                 .UseMauiCommunityToolkit()
-                .UseMauiCommunityToolkitCore()
-                .ConfigureFonts(fonts =>
-                {
-                    fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
-                    fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
-                });
+                .UseMauiCommunityToolkitCore();
 
             CultureInfo.DefaultThreadCurrentCulture = new CultureInfo("pt");
-            Register.RegisterRoutesAndPageServices(builder);
+
+            Register.LoadFonts(builder);
             Register.RegisterServices(builder);
+            Register.RegisterRoutesAndPageServices(builder);
 
 #if DEBUG
             builder.Logging.AddDebug();

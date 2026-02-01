@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Maui Showcase")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+59c7394db3aebac97fd0a62075e6d4efe5b48575")]
 [assembly: System.Reflection.AssemblyProductAttribute("Maui Showcase")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Maui Showcase")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

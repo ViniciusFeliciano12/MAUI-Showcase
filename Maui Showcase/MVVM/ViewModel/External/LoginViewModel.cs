@@ -2,6 +2,7 @@
 using Maui_Showcase.MVVM.Model;
 using Maui_Showcase.Services.Interfaces;
 using Maui_Showcase.Utils;
+using Plugin.Fingerprint;
 using System.Diagnostics;
 using System.Windows.Input;
 
@@ -10,9 +11,10 @@ namespace Maui_Showcase.MVVM.ViewModel.External
     public partial class LoginViewModel : BaseViewModel
     {
         #region Interface
+        public IRestService RestService { get; set; }
 
         public ICommand LoginCommand { get; set; }
-        public IRestService RestService { get; set; }
+        public ICommand ChangePasswordVisibility { get; set; }
         public ICommand NavigateToRegisterCommand { get; set; }
 
         #endregion
@@ -41,20 +43,52 @@ namespace Maui_Showcase.MVVM.ViewModel.External
             }
         }
 
+        private bool _fingerPrintSupported;
+        public bool FingerPrintSupported
+        {
+            get => _fingerPrintSupported;
+            set
+            {
+                _fingerPrintSupported = value;
+                OnPropertyChanged(nameof(FingerPrintSupported));
+            }
+        }
+
+        private bool _passwordNotVisible = true;
+        public bool PasswordNotVisible
+        {
+            get => _passwordNotVisible;
+            set
+            {
+                _passwordNotVisible = value;
+                OnPropertyChanged(nameof(PasswordNotVisible));
+            }
+        }
+
         #endregion
 
         public LoginViewModel(INavigationService navigation, IRestService rest) : base(navigation)
         {
             RestService = rest;
-            
+
             LoginCommand = new AsyncRelayCommand(Login);
             NavigateToRegisterCommand = new AsyncRelayCommand(NavigateToRegister);
+            ChangePasswordVisibility = new Command(item => PasswordNotVisible = !PasswordNotVisible);
+
+            VerifyFingerprintSupport();
         }
 
         #region Methods
 
+        private async void VerifyFingerprintSupport()
+        {
+            FingerPrintSupported = await CrossFingerprint.Current.IsAvailableAsync(true);
+        }
+
         private async Task Login()
         {
+            IsBusy = true;
+
             try
             {
                 if (string.IsNullOrEmpty(Username) && string.IsNullOrEmpty(Password))
@@ -71,7 +105,8 @@ namespace Maui_Showcase.MVVM.ViewModel.External
 
                 if (succes)
                 {
-                    message = "Logando...";
+                    message = "Login feito";
+                    NavigationService.Login();
                 }
                 else
                 {
@@ -84,6 +119,8 @@ namespace Maui_Showcase.MVVM.ViewModel.External
             {
                 Debug.WriteLine(ex.InnerException);
             }
+
+            IsBusy = false;
         }
 
         private async Task NavigateToRegister()

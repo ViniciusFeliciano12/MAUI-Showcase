@@ -4,63 +4,90 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:page="clr-namespace:Maui_Showcase.MVVM.ViewModel.External"
     x:Class="Maui_Showcase.External.LoginPage"
+    xmlns:custom="clr-namespace:Maui_Showcase.Custom"
     x:DataType="page:LoginViewModel"
     HideSoftInputOnTapped="True"
     Shell.TabBarIsVisible="False"
     BackgroundColor="#BABABA">
 
     <ScrollView>
-        <VerticalStackLayout
-            VerticalOptions="Center">
-            <Border
-                Margin="16"
-                Padding="16, 24"
-                Stroke="Black"
-                VerticalOptions="Center"
-                BackgroundColor="White"
-                StrokeShape="RoundRectangle 16">
-                <VerticalStackLayout
-                    Spacing="12">
-                    <Label
-                        Text="Login"
-                        FontSize="20"
-                        TextColor="Black"
-                        HorizontalOptions="Center" />
+        <Grid>
+            <ActivityIndicator
+                Color="Black"
+                Margin="0,16,0,0"
+                HeightRequest="32"
+                VerticalOptions="Start"
+                IsVisible="{Binding IsBusy}"
+                IsRunning="{Binding IsBusy}"
+                IsEnabled="{Binding IsBusy}" />
 
-                    <Border
-                        Padding="12,0"
-                        StrokeShape="RoundRectangle 12">
-                        <Entry
+            <VerticalStackLayout
+                VerticalOptions="Center">
+                <Border
+                    Margin="16"
+                    Padding="16, 24"
+                    Stroke="Black"
+                    VerticalOptions="Center"
+                    BackgroundColor="White"
+                    StrokeShape="RoundRectangle 16">
+                    <VerticalStackLayout
+                        Spacing="12">
+                        <Label
+                            Text="Login"
+                            FontSize="20"
                             TextColor="Black"
-                            Placeholder="Username"
-                            Text="{Binding Username}" />
-                    </Border>
+                            HorizontalOptions="Center" />
 
-                    <Border
-                        Padding="12,0"
-                        StrokeShape="RoundRectangle 12">
-                        <Entry
-                            IsPassword="True"
-                            TextColor="Black"
-                            Placeholder="Password"
-                            Text="{Binding Password}" />
-                    </Border>
+                        <Border
+                            Padding="12,0"
+                            StrokeShape="RoundRectangle 12">
+                            <Entry
+                                TextColor="Black"
+                                Placeholder="teste@email.com"
+                                Text="{Binding Username}" />
+                        </Border>
 
-                    <Button
-                        Text="Logar"
-                        Margin="0,16,0,0"
-                        Command="{Binding LoginCommand}" />
+                        <Border
+                            Padding="12,0"
+                            StrokeShape="RoundRectangle 12">
+                            <Grid
+                                ColumnDefinitions="*, Auto">
+                                <Entry
+                                    TextColor="Black"
+                                    Placeholder="insira a senha"
+                                    Text="{Binding Password}"
+                                    IsPassword="{Binding PasswordNotVisible}" />
 
-                    <Button
-                        Text="Cadastrar"
-                        Command="{Binding NavigateToRegisterCommand}"/>
+                                <custom:CustomFontAwesome
+                                    Grid.Column="1"
+                                    FontSize="18"
+                                    IconUnicode="f06e"
+                                    TextColor="Black"
+                                    VerticalOptions="Center">
+                                    <custom:CustomFontAwesome.GestureRecognizers>
+                                        <TapGestureRecognizer
+                                            Command="{Binding ChangePasswordVisibility}" />
+                                    </custom:CustomFontAwesome.GestureRecognizers>
+                                </custom:CustomFontAwesome>
+                            </Grid>
+                        </Border>
 
-                    <Button
-                        TextColor="Red"
-                        Text="Recuperar Senha"
-                        BackgroundColor="Transparent"/>
-                </VerticalStackLayout>
-            </Border>
-        </VerticalStackLayout>
+                        <Button
+                            Text="Logar"
+                            Margin="0,16,0,0"
+                            Command="{Binding LoginCommand}" />
+
+                        <Button
+                            Text="Cadastrar"
+                            Command="{Binding NavigateToRegisterCommand}" />
+
+                        <Button
+                            TextColor="Red"
+                            Text="Recuperar Senha"
+                            BackgroundColor="Transparent" />
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+        </Grid>
     </ScrollView>
 </ContentPage>
