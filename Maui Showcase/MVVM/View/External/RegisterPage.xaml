@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:page="clr-namespace:Maui_Showcase.MVVM.ViewModel.External"
+    x:Class="Maui_Showcase.MVVM.View.External.RegisterPage"
+    x:DataType="page:RegisterViewModel"
+    Shell.NavBarIsVisible="False"
+    HideSoftInputOnTapped="True"
+    BackgroundColor="#BABABA">
+    <ScrollView>
+        <VerticalStackLayout
+            VerticalOptions="Center">
+            <Border
+                Margin="16"
+                Padding="16, 24"
+                Stroke="Black"
+                VerticalOptions="Center"
+                BackgroundColor="White"
+                StrokeShape="RoundRectangle 16">
+                <VerticalStackLayout
+                    Spacing="12">
+                    <Label
+                        FontSize="20"
+                        Text="Registro"
+                        TextColor="Black"
+                        HorizontalOptions="Center" />
+
+                    <Border
+                        Padding="12,0"
+                        StrokeShape="RoundRectangle 12">
+                        <Entry
+                            TextColor="Black"
+                            Placeholder="Username"
+                            Text="{Binding Username}" />
+                    </Border>
+
+                    <Border
+                        Padding="12,0"
+                        StrokeShape="RoundRectangle 12">
+                        <Entry
+                            IsPassword="True"
+                            TextColor="Black"
+                            Placeholder="Password"
+                            Text="{Binding Password}" />
+                    </Border>
+
+                    <Border
+                        Padding="12,0"
+                        StrokeShape="RoundRectangle 12">
+                        <Entry
+                            IsPassword="True"
+                            TextColor="Black"
+                            Placeholder="Confirm Password"
+                            Text="{Binding ConfirmPassword}" />
+                    </Border>
+
+                    <Button
+                        Text="Registrar"
+                        Command="{Binding RegisterCommand}" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

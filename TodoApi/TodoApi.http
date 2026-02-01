@@ -1,0 +1,44 @@
+﻿@TodoApi_HostAddress = https://localhost:7299
+
+
+POST {{TodoApi_HostAddress}}/todoitems/todoitems
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InZpbmljaXVzZmVsaWNpYW5vMTIzNDVAaG90bWFpbC5jb20iLCJlbWFpbCI6InZpbmljaXVzZmVsaWNpYW5vMTIzNDVAaG90bWFpbC5jb20iLCJuYW1laWQiOiJlOTFmYzEwZC1kMTRiLTQwYzgtODllMy01YjY3NzZjZGU2NzIiLCJuYmYiOjE3Njk5MDIyNTUsImV4cCI6MTc2OTkwOTQ1NSwiaWF0IjoxNzY5OTAyMjU1fQ.Nw_mTsTlHYYD2apei6PeWxn0mTf3yA60UHEWOnVRsfM
+Content-Type: application/json
+
+{
+  "name":"walk do",
+  "isComplete":true
+}
+
+###
+
+POST {{TodoApi_HostAddress}}/todoitems/todoitems
+Content-Type: application/json
+
+{
+  //Todo
+}
+
+###
+
+
+POST {{TodoApi_HostAddress}}/register
+Content-Type: application/json
+
+{
+  "Email":"viniciusfeliciano12345@hotmail.com",
+  "Password":"ShiroAzaoi1!",
+  "ConfirmPassword":"ShiroAzaoi1!"
+}
+###
+
+
+POST {{TodoApi_HostAddress}}/login
+Content-Type: application/json
+
+{
+  "Email":"viniciusfeliciano12345@hotmail.com",
+  "Password":"ShiroAzaoi1!"
+}
+
+###

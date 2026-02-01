@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:page="clr-namespace:Maui_Showcase.MVVM.ViewModel.External"
+    x:Class="Maui_Showcase.External.LoginPage"
+    x:DataType="page:LoginViewModel"
+    HideSoftInputOnTapped="True"
+    Shell.TabBarIsVisible="False"
+    BackgroundColor="#BABABA">
+
+    <ScrollView>
+        <VerticalStackLayout
+            VerticalOptions="Center">
+            <Border
+                Margin="16"
+                Padding="16, 24"
+                Stroke="Black"
+                VerticalOptions="Center"
+                BackgroundColor="White"
+                StrokeShape="RoundRectangle 16">
+                <VerticalStackLayout
+                    Spacing="12">
+                    <Label
+                        Text="Login"
+                        FontSize="20"
+                        TextColor="Black"
+                        HorizontalOptions="Center" />
+
+                    <Border
+                        Padding="12,0"
+                        StrokeShape="RoundRectangle 12">
+                        <Entry
+                            TextColor="Black"
+                            Placeholder="Username"
+                            Text="{Binding Username}" />
+                    </Border>
+
+                    <Border
+                        Padding="12,0"
+                        StrokeShape="RoundRectangle 12">
+                        <Entry
+                            IsPassword="True"
+                            TextColor="Black"
+                            Placeholder="Password"
+                            Text="{Binding Password}" />
+                    </Border>
+
+                    <Button
+                        Text="Logar"
+                        Margin="0,16,0,0"
+                        Command="{Binding LoginCommand}" />
+
+                    <Button
+                        Text="Cadastrar"
+                        Command="{Binding NavigateToRegisterCommand}"/>
+
+                    <Button
+                        TextColor="Red"
+                        Text="Recuperar Senha"
+                        BackgroundColor="Transparent"/>
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

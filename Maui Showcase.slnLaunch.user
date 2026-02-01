@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Aplicativo + API",
+    "Projects": [
+      {
+        "Path": "Maui Showcase\\Maui Showcase.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TodoApi\\TodoApi.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
